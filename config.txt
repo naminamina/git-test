@@ -1,1 +1,1 @@
-greeting = konnichiwa
+greeting = yo
